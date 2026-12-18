@@ -1,0 +1,8 @@
+{
+  "name": "Remix Galaxy Repair AI",
+  "description": "AI-powered tools to repair, optimize, and fix Samsung Galaxy Android system issues for peak performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
